@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "title": "Aurelia Airways",
+    "meta": "Capstone 1 · HTML and CSS website",
+    "description": "A responsive, multi-page airline booking website for a fictional Manila-based carrier, with flight listings, destination pages, a booking request form, and an FAQ. Built with HTML, CSS, and Bootstrap 5, with no JavaScript.",
+    "points": [],
+    "tags": [
+      "HTML5",
+      "CSS",
+      "Bootstrap 5"
+    ],
+    "image": "/assets/aurelia.png",
+    "alt": "Screenshot of the Aurelia Airways booking website",
+    "codeUrl": "https://github.com/astralkane97/airline-booking-system",
+    "liveUrl": "https://astralkane97.github.io/airline-booking-system/index.html",
+    "docsUrl": ""
+  },
+  {
+    "id": 2,
+    "title": "E-Commerce App",
+    "meta": "Capstone 2 · Back-end REST API",
+    "description": "A REST API for an online store, built with a teammate using Node.js, Express.js, and MongoDB, and deployed to a live AWS endpoint. It covers user accounts with token-based authentication, products, a shopping cart, and orders, with separate admin and customer access.",
+    "points": [
+      "My part: user details, set-as-admin, and password updates",
+      "Single-product retrieval, updates, archiving, and activation",
+      "Cart quantity updates and product search by name and price range",
+      "Order checkout and the logged-in user's order history"
+    ],
+    "tags": [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST API",
+      "Postman"
+    ],
+    "image": "/assets/csp2-api-docs.png",
+    "alt": "Postman documentation for the Capstone 2 e-commerce API",
+    "codeUrl": "https://github.com/astralkane97/csp2-b640-bayla-sabaddin",
+    "liveUrl": "",
+    "docsUrl": "https://documenter.getpostman.com/view/59001940/2sBYHaNcPs"
+  },
+  {
+    "id": 3,
+    "title": "DRIP",
+    "meta": "Capstone 3 · Full-stack responsive e-commerce website",
+    "description": "A full-stack e-commerce store for a fictional Los Angeles streetwear label, built with a teammate. Customers browse and filter the catalog, add sized items to a cart, check out with shipping and delivery options, and track their orders. Admins get a dashboard with sales stats, a weekly revenue chart, and tools to manage products, orders, and users.",
+    "points": [
+      "Vue 3 front end with Vue Router, Pinia stores, and Axios",
+      "Express and MongoDB API with JWT auth, bcrypt password hashing, and Google Sign-In",
+      "Catalog search, category and size filters, price range, sorting, and pagination",
+      "Admin dashboard for products, orders, order status, and users"
+    ],
+    "tags": [
+      "Vue 3",
+      "Pinia",
+      "Bootstrap 5",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Vercel"
+    ],
+    "image": "/assets/csp3-drip.png",
+    "alt": "Home page of the DRIP streetwear store",
+    "codeUrl": "https://github.com/astralkane97/b640-csp3-bayla-sabaddin",
+    "liveUrl": "https://b640-csp3-bayla-sabaddin.vercel.app/",
+    "docsUrl": ""
+  }
+]
